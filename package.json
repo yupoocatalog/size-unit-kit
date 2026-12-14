@@ -1,0 +1,35 @@
+{
+  "name": "size-unit-kit",
+  "version": "1.0.0",
+  "description": "Zero-dependency international footwear sizing converter, flat-lay garment calculator, football soleplate lookup, and bag device-fit checker.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "size-unit-kit": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "footwear-sizing",
+    "shoe-size-converter",
+    "mondopoint",
+    "garment-measurements",
+    "flat-lay",
+    "soleplate",
+    "bag-dimensions",
+    "ecommerce"
+  ],
+  "license": "MIT",
+  "homepage": "https://yupooo.net/en/categories",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yupoocatalog/size-unit-kit.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
