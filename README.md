@@ -12,14 +12,20 @@ Maintained as an open-source helper alongside [Yupoo Catalog](https://yupooo.net
 - **Football Soleplate Lookup** — Standard surface & stud definitions for `FG`, `AG`, `TF`, `IC`/`IN`, `SG`, and `MG`
 - **Bag Capacity & Device Fit** — Orientation-independent clearance checks for smartphones, 11" tablets, and 13"/14"/16" laptops
 
-## Quick Start
+## Installation
 
 ```bash
-node bin/cli.js shoe eu 43
-node bin/cli.js foot 26.2 0.5
-node bin/cli.js chest 58 flat cm
-node bin/cli.js soleplate AG
-node bin/cli.js bag 35 26 11 laptop-14
+npm install size-unit-kit
+```
+
+Or run the CLI directly with `npx`:
+
+```bash
+npx size-unit-kit shoe eu 43
+npx size-unit-kit foot 26.2 0.5
+npx size-unit-kit chest 58 flat cm
+npx size-unit-kit soleplate AG
+npx size-unit-kit bag 35 26 11 laptop-14
 ```
 
 ### Programmatic Usage
@@ -31,7 +37,7 @@ import {
   convertGarmentChest,
   describeSoleplate,
   checkBagDeviceFit,
-} from "./src/index.js";
+} from "size-unit-kit";
 
 console.log(convertFootwearSize("eu", 42));
 console.log(recommendFootwearFromCm(26.0, { allowanceCm: 0.5 }));

@@ -10,6 +10,13 @@
   "bin": {
     "size-unit-kit": "./bin/cli.js"
   },
+  "files": [
+    "src/",
+    "bin/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
   "scripts": {
     "test": "node --test test/*.test.js"
   },
@@ -21,13 +28,21 @@
     "flat-lay",
     "soleplate",
     "bag-dimensions",
-    "ecommerce"
+    "ecommerce",
+    "sizing-cli"
   ],
+  "author": "Yupoo Catalog <support@yupooo.net> (https://yupooo.net/en)",
   "license": "MIT",
   "homepage": "https://yupooo.net/en/categories",
   "repository": {
     "type": "git",
     "url": "https://github.com/yupoocatalog/size-unit-kit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yupoocatalog/size-unit-kit/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "engines": {
     "node": ">=18.0.0"
